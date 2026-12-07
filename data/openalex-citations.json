@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://openalex.org",
-  "updatedAt": "2026-11-30T06:13:42.491Z",
+  "updatedAt": "2026-12-07T06:16:48.772Z",
   "entries": [
     {
       "publicationKey": "2026:physics aware spectrum coordination in uav networks via explainable distributed learning",
@@ -20,7 +20,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:deep reinforcement learning framework for adaptive beamforming in ris aided high altitude platform based sagin",
@@ -31,7 +31,7 @@
       "openAlexId": "W7171533499",
       "openAlexUrl": "https://openalex.org/W7171533499",
       "doi": "https://doi.org/10.1109/jiot.2026.3717761",
-      "citedByCount": 0,
+      "citedByCount": 1,
       "verification": {
         "title": true,
         "authors": true,
@@ -39,7 +39,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:privacy embedded spectrum coordination in 6g v2x networks an attention driven multi agent learning approach",
@@ -50,7 +50,7 @@
       "openAlexId": "W7161712616",
       "openAlexUrl": "https://openalex.org/W7161712616",
       "doi": "https://doi.org/10.1109/mnet.2026.3690057",
-      "citedByCount": 4,
+      "citedByCount": 5,
       "verification": {
         "title": true,
         "authors": true,
@@ -58,7 +58,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:multi layer jamming detection and classification in 6g enabled satellite air ground integrated networks using machine learning",
@@ -69,7 +69,7 @@
       "openAlexId": "W7140146914",
       "openAlexUrl": "https://openalex.org/W7140146914",
       "doi": "https://doi.org/10.1109/tnse.2026.3676399",
-      "citedByCount": 10,
+      "citedByCount": 11,
       "verification": {
         "title": true,
         "authors": true,
@@ -77,7 +77,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:proactive handover management in 6g low altitude economy networks for aerial vehicles using artificial general intelligence",
@@ -88,7 +88,7 @@
       "openAlexId": "W7127270655",
       "openAlexUrl": "https://openalex.org/W7127270655",
       "doi": "https://doi.org/10.1109/tccn.2026.3660763",
-      "citedByCount": 13,
+      "citedByCount": 14,
       "verification": {
         "title": true,
         "authors": true,
@@ -96,7 +96,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:amadrl privacy aware attention based multiagent deep reinforcement learning for optimizing spectral allocation in 6g vehicular networks",
@@ -107,7 +107,7 @@
       "openAlexId": "W4416707545",
       "openAlexUrl": "https://openalex.org/W4416707545",
       "doi": "https://doi.org/10.1109/jiot.2025.3637515",
-      "citedByCount": 14,
+      "citedByCount": 15,
       "verification": {
         "title": true,
         "authors": true,
@@ -115,7 +115,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:latency aware intelligent handover approach for flying vehicles in low altitude economy networks",
@@ -134,7 +134,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:ai native end to end link management over sagin via anomaly resilient prediction for 6g in flight communications",
@@ -153,7 +153,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:deep reinforcement learning for interference suppression in ris aided space air ground integrated networks",
@@ -164,7 +164,7 @@
       "openAlexId": "W7168364013",
       "openAlexUrl": "https://openalex.org/W7168364013",
       "doi": "https://doi.org/10.1109/iccworkshops63917.2026.11586530",
-      "citedByCount": 10,
+      "citedByCount": 11,
       "verification": {
         "title": true,
         "authors": true,
@@ -172,7 +172,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:q flap quantum secured federated learning with adaptive protection for jamming resilient leo satellite iot networks",
@@ -183,7 +183,7 @@
       "openAlexId": "W7166559792",
       "openAlexUrl": "https://openalex.org/W7166559792",
       "doi": "https://doi.org/10.1109/infocom59046.2026.11571279",
-      "citedByCount": 0,
+      "citedByCount": 1,
       "verification": {
         "title": true,
         "authors": true,
@@ -191,7 +191,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:energy efficient dynamic spectrum allocation for massive thz iot networks using quantum approximate optimization algorithm",
@@ -202,7 +202,7 @@
       "openAlexId": "W7168255961",
       "openAlexUrl": "https://openalex.org/W7168255961",
       "doi": "https://doi.org/10.1109/icc59461.2026.11587626",
-      "citedByCount": 0,
+      "citedByCount": 1,
       "verification": {
         "title": true,
         "authors": true,
@@ -210,7 +210,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2026:federated meta learning for ultra fast resource allocation in dense cell free massive mimo 6g networks",
@@ -221,7 +221,7 @@
       "openAlexId": "W7168265622",
       "openAlexUrl": "https://openalex.org/W7168265622",
       "doi": "https://doi.org/10.1109/icc59461.2026.11587010",
-      "citedByCount": 0,
+      "citedByCount": 1,
       "verification": {
         "title": true,
         "authors": true,
@@ -229,7 +229,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:joint optimization of irs and thz resource allocation in 6g iot networks an adaptive online maddpg approach",
@@ -240,7 +240,7 @@
       "openAlexId": "W4413553575",
       "openAlexUrl": "https://openalex.org/W4413553575",
       "doi": "https://doi.org/10.1109/jiot.2025.3602389",
-      "citedByCount": 27,
+      "citedByCount": 28,
       "verification": {
         "title": true,
         "authors": true,
@@ -248,7 +248,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:hybrid trajectory prediction for robust thz beam alignment in mobile networks",
@@ -259,7 +259,7 @@
       "openAlexId": "W7167578461",
       "openAlexUrl": "https://openalex.org/W7167578461",
       "doi": "https://doi.org/10.1109/gcwkshps68340.2025.11590891",
-      "citedByCount": 0,
+      "citedByCount": 1,
       "verification": {
         "title": true,
         "authors": true,
@@ -267,7 +267,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:mitigating multi layer jamming attacks in satellite air ground integrated networks",
@@ -286,7 +286,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:novel breakout local search for offloading tasks in multi tiered cloud environment considering transmission and processing",
@@ -305,7 +305,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:ensemble learning based channel prediction for real world indoor 6g wigig networks",
@@ -324,7 +324,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:weather attenuation dataset generation method for prediction based control of non terrestrial high frequency wireless networks",
@@ -343,7 +343,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2025:empirical analysis of statistical variation in channel data of wigig networks towards 6g",
@@ -362,7 +362,7 @@
         "doi": true,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2024:an efficient beam searching in hybrid intelligent reflecting refracting surfaces irs aided mmwave 6g network",
@@ -381,7 +381,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2024:interference suppression in haps based space air ground integrated networks using a codebook based approach",
@@ -392,7 +392,7 @@
       "openAlexId": "W4401725792",
       "openAlexUrl": "https://openalex.org/W4401725792",
       "doi": "https://doi.org/10.1109/tvt.2024.3446999",
-      "citedByCount": 22,
+      "citedByCount": 23,
       "verification": {
         "title": true,
         "authors": true,
@@ -400,7 +400,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2024:simultaneous multiple connections and increased frequency efficiency using beam squint approach for irs based communication",
@@ -419,7 +419,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2024:smart handover with predicted user behavior using convolutional neural networks for wigig systems",
@@ -430,7 +430,7 @@
       "openAlexId": "W4390787967",
       "openAlexUrl": "https://openalex.org/W4390787967",
       "doi": "https://doi.org/10.1109/mnet.2024.3353301",
-      "citedByCount": 43,
+      "citedByCount": 44,
       "verification": {
         "title": true,
         "authors": true,
@@ -438,7 +438,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2024:traffic prediction based dynamic resource control strategy in haps mounted mec assisted satellite communication systems",
@@ -451,7 +451,7 @@
       "doi": null,
       "citedByCount": null,
       "reason": "No candidate passed exact title, author, and publication-year verification.",
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2023:a survey on multi ap coordination approaches over emerging wlans future directions and open challenges",
@@ -462,7 +462,7 @@
       "openAlexId": "W4389960977",
       "openAlexUrl": "https://openalex.org/W4389960977",
       "doi": "https://doi.org/10.1109/comst.2023.3344167",
-      "citedByCount": 116,
+      "citedByCount": 117,
       "verification": {
         "title": true,
         "authors": true,
@@ -470,7 +470,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2023:haps based interference suppression through null broadening with directivity control in space air ground integrated networks",
@@ -481,7 +481,7 @@
       "openAlexId": "W4385221014",
       "openAlexUrl": "https://openalex.org/W4385221014",
       "doi": "https://doi.org/10.1109/tvt.2023.3295385",
-      "citedByCount": 34,
+      "citedByCount": 35,
       "verification": {
         "title": true,
         "authors": true,
@@ -489,7 +489,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2021:a smart internet wide port scan approach for improving iot security under dynamic wlan environments",
@@ -500,7 +500,7 @@
       "openAlexId": "W4206448830",
       "openAlexUrl": "https://openalex.org/W4206448830",
       "doi": "https://doi.org/10.1109/jiot.2021.3132389",
-      "citedByCount": 39,
+      "citedByCount": 41,
       "verification": {
         "title": true,
         "authors": true,
@@ -508,7 +508,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2021:a network aware internet wide scan for security maximization of ipv6 enabled wlan iot devices",
@@ -521,7 +521,7 @@
       "doi": null,
       "citedByCount": null,
       "reason": "No candidate passed exact title, author, and publication-year verification.",
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2020:a novel iot aware wlan environment identification for efficient internet wide port scan",
@@ -540,7 +540,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2020:security analysis of network oblivious internet wide scan for ieee 802 11ah enabled iot",
@@ -559,7 +559,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2019:energy efficient group paging mechanism for qos constrained mobile iot devices over lte a pro networks under 5g",
@@ -578,7 +578,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2018:novel group paging scheme for improving energy efficiency of iot devices over lte a pro networks with qos considerations",
@@ -597,7 +597,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2017:a survey on network methodologies for real time analytics of massive iot data and open research issues",
@@ -608,7 +608,7 @@
       "openAlexId": "W2605945764",
       "openAlexUrl": "https://openalex.org/W2605945764",
       "doi": "https://doi.org/10.1109/comst.2017.2694469",
-      "citedByCount": 472,
+      "citedByCount": 471,
       "verification": {
         "title": true,
         "authors": true,
@@ -616,7 +616,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     },
     {
       "publicationKey": "2015:reliability assessment of cyber physical systems a hardware software interaction perspective",
@@ -635,7 +635,7 @@
         "doi": null,
         "accepted": true
       },
-      "checkedAt": "2026-11-30T06:13:42.491Z"
+      "checkedAt": "2026-12-07T06:16:48.772Z"
     }
   ]
 }
